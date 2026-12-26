@@ -1,7 +1,7 @@
 # AU Q-EZ
 
 <p align="center">
-  <img src="icons/icon128.png" alt="AU Q-EZ logo" width="128">
+  <img src="icons/icon128.png" alt="AU Q-EZ logo" width="100%">
 </p>
 
 A student-made Chrome extension for Air University's QEC feedback forms. Choose a rating and a comment once, then fill a course, teacher or online learning evaluation.
