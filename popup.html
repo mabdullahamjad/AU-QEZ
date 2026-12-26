@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AU Q-EZ</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="icons/icon128.png" width="42" height="42" alt="">
+    <div>
+      <h1>AU Q-EZ</h1>
+      <small>Course · Teacher · Online learning</small>
+    </div>
+  </header>
+  <main>
+    <label>Rating
+      <select id="ratingMode">
+        <option value="1">A — Strongly agree</option>
+        <option value="2">B — Agree</option>
+        <option value="3">C — Disagree</option>
+        <option value="4">D — Strongly disagree</option>
+        <option value="random-all">Random A–D</option>
+        <option value="random-ab">Random A or B (mostly A)</option>
+      </select>
+    </label>
+    <label>Comment
+      <input type="text" id="commentText" value="Good" placeholder="Good" maxlength="200">
+    </label>
+    <label class="toggle">
+      <input id="autoRun" type="checkbox">
+      Fill automatically on page load
+    </label>
+    <label class="toggle">
+      <input id="autoSubmit" type="checkbox" checked>
+      Submit after filling a single form
+    </label>
+  </main>
+  <button id="fill">Fill this form</button>
+  <section>
+    <small>Batch actions submit each form automatically.</small>
+    <button id="current">This proforma only</button>
+    <button id="all">All 3 proformas</button>
+  </section>
+  <button id="stop" hidden>Stop batch</button>
+  <p id="status" role="status"></p>
+</body>
+</html>

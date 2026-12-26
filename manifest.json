@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "AU Q-EZ",
+  "version": "1.0.2",
+  "description": "Fill course, teacher and online learning evaluations on Air University's QEC portal.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AU Q-EZ",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [{
+    "matches": [
+      "https://*.au.edu.pk/qec/*",
+      "https://*.au.edu.pk/QEC/*",
+      "https://*.au.edu.pk/Qec/*",
+      "https://qec.au.edu.pk/*"
+    ],
+    "js": ["autofill.js", "content.js"]
+  }]
+}
